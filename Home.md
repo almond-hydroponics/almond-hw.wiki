@@ -7,7 +7,7 @@ This project serves as a control system for a hydroponics farm where the users w
 ***
 
 #### **Code analysis**
-* Does my code follow the [**team's convention**](https://github.com/mashafrancis/almond-hw/wiki) as regards
+* Does my code follow the [**team's convention**](https://github.com/mashafrancis/almond-hw/wiki/GitHub-Conventions) as regards
 
   1. **Namings**
 
@@ -15,7 +15,7 @@ This project serves as a control system for a hydroponics farm where the users w
 
   2. **Ordering**
 
-     Are my imports appropriately ordered as outlined in the [wiki](https://github.com/andela/activo-web/wiki/Import-Ordering)?
+     Are my imports appropriately ordered as outlined in the [wiki](https://github.com/mashafrancis/almond-hw/wiki)?
 
 * Did I repeat any code that could have been abstracted and concise?
 * Is there a section of code that I could have made re-usable?
@@ -28,11 +28,11 @@ This project serves as a control system for a hydroponics farm where the users w
 
 #### **Commit Message**
 * Does my PR have more than five commit messages? If yes, are all of them necessary or can they be squashed to be less than 5 key commits?
-* Does my commit message follow the outlined [team convention](https://github.com/mashafrancis/Almond/wiki/GitHub-Conventions)?
+* Does my commit message follow the outlined [team convention](https://github.com/mashafrancis/almond-hw/wiki/GitHub-Conventions)?
 
 #### **Pull Request**
-* Does my PR title match the outlined [team convention in the engineering playbook](https://github.com/andela/engineering-playbook/tree/master/5.%20Developing/Conventions#pr-title)?
-* Is my PR body based off the [template](https://github.com/andela/activo-web/blob/develop/PULL_REQUEST_TEMPLATE.md) provided for raising a PR?
+* Does my PR title match the outlined [team convention guide](https://github.com/mashafrancis/almond-hw/wiki/GitHub-Conventions)?
+* Is my PR body based off the [template](https://github.com/mashafrancis/almond-hw/blob/develop/PULL_REQUEST_TEMPLATE.md) provided for raising a PR?
 
 #### **Tests and Checks**
 * Are my tests passing on my local machine and on CircleCI?
